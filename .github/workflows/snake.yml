@@ -18,7 +18,8 @@ jobs:
         with:
           github_user_name: priyanka91722
           outputs: |
-            dist/snake.svg?color_snake=#4a1f3d&color_dots=#f1eaec,#e3c4d3,#c98faa,#a8627f,#8d3a63
+            dist/snake.svg?color_snake=#8b5cf6&color_dots=#ebedf0,#bfdbfe,#60a5fa,#14b8a6,#0f766e
+            dist/snake-dark.svg?color_snake=#f59e0b&color_dots=#161b22,#1e3a5f,#2563eb,#14b8a6,#5eead4
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
