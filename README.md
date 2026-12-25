@@ -1,18 +1,18 @@
 <div align="center">
 
-<img src="./assets/intro.svg" width="100%" alt="Priyanka Chavan, Full Stack Developer"/>
+<img src="./intro.svg" width="100%" alt="Priyanka Chavan, Full Stack Developer"/>
 
-<img src="./assets/s-about.svg" width="100%" alt="About me"/>
+<img src="./s-about.svg" width="100%" alt="About me"/>
 
 I’m a Computer Engineering student in Mumbai. I build websites and apps, and I enjoy the behind-the-scenes part most.<br>I’ve also helped with open source (free software anyone can improve) many times.
 
-<img src="./assets/metro.svg" width="100%" alt="My journey: started Computer Engineering in 2023; joined the college tech team in 2024; interned at Suvidha Foundation and Quickyearning in 2025; open source with GirlScript Summer of Code and Code Social; interned at BharatCares and SmartBridge in 2026; graduating 2027."/>
+<img src="./metro.svg" width="100%" alt="My journey: started Computer Engineering in 2023; joined the college tech team in 2024; interned at Suvidha Foundation and Quickyearning in 2025; open source with GirlScript Summer of Code and Code Social; interned at BharatCares and SmartBridge in 2026; graduating 2027."/>
 
-<img src="./assets/s-projects.svg" width="100%" alt="Things I have built"/>
+<img src="./s-projects.svg" width="100%" alt="Things I have built"/>
 
-<img src="./assets/projects-line.svg" width="100%" alt="ExamGuard: Finds leaked exam papers and sends an alert. MailOps: Writes email replies for you inside Gmail. CampusConnect: Takes attendance by QR code and sends emails. SmartCode: Gives hints to help you solve coding problems."/>
+<img src="./projects-line.svg" width="100%" alt="ExamGuard: Finds leaked exam papers and sends an alert. MailOps: Writes email replies for you inside Gmail. CampusConnect: Takes attendance by QR code and sends emails. SmartCode: Gives hints to help you solve coding problems."/>
 
-<img src="./assets/s-stack.svg" width="100%" alt="Tools I use"/>
+<img src="./s-stack.svg" width="100%" alt="Tools I use"/>
 
 <table>
 <tr><td><b>🔵 Languages</b></td><td><img src="https://skillicons.dev/icons?i=c,cpp,cs,java,py,js,ts,php" alt="c,cpp,cs,java,py,js,ts,php"/></td></tr>
@@ -23,7 +23,7 @@ I’m a Computer Engineering student in Mumbai. I build websites and apps, and I
 <tr><td><b>🔴 Design</b></td><td><img src="https://skillicons.dev/icons?i=figma,blender,unity" alt="figma,blender,unity"/></td></tr>
 </table>
 
-<img src="./assets/s-activity.svg" width="100%" alt="My coding activity"/>
+<img src="./s-activity.svg" width="100%" alt="My coding activity"/>
 
 <img src="https://streak-stats.demolab.com?user=priyanka91722&hide_border=true&background=00000000&ring=14B8A6&fire=F59E0B&currStreakLabel=8B5CF6&sideLabels=3B82F6&currStreakNum=14B8A6&sideNums=3B82F6&dates=8B8FA8" alt="GitHub streak"/>
 
@@ -32,7 +32,7 @@ I’m a Computer Engineering student in Mumbai. I build websites and apps, and I
 <img src="https://raw.githubusercontent.com/priyanka91722/priyanka91722/output/snake.svg" width="100%" alt="Contribution snake"/>
 </picture>
 
-<img src="./assets/s-connect.svg" width="100%" alt="Say hello"/>
+<img src="./s-connect.svg" width="100%" alt="Say hello"/>
 
 <a href="https://github.com/priyanka91722"><img src="https://img.shields.io/badge/GitHub-3b82f6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="https://linkedin.com/in/priyankachavan220406"><img src="https://img.shields.io/badge/LinkedIn-14b8a6?style=for-the-badge" alt="LinkedIn"/></a>
