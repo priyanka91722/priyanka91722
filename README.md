@@ -23,6 +23,10 @@ I’m a Computer Engineering student in Mumbai. I build websites and apps, and I
 <tr><td><b>🔴 Design</b></td><td><img src="https://skillicons.dev/icons?i=figma,blender,unity" alt="figma,blender,unity"/></td></tr>
 </table>
 
+<img src="./s-outside.svg" width="100%" alt="When I’m not coding"/>
+
+<img src="./outside.svg" width="100%" alt="Bharatanatyam: trained for 7 years. Mandala art gives me peace."/>
+
 <img src="./s-activity.svg" width="100%" alt="My coding activity"/>
 
 <img src="https://streak-stats.demolab.com?user=priyanka91722&hide_border=true&background=00000000&ring=14B8A6&fire=F59E0B&currStreakLabel=8B5CF6&sideLabels=3B82F6&currStreakNum=14B8A6&sideNums=3B82F6&dates=8B8FA8" alt="GitHub streak"/>
@@ -34,9 +38,9 @@ I’m a Computer Engineering student in Mumbai. I build websites and apps, and I
 
 <img src="./s-connect.svg" width="100%" alt="Say hello"/>
 
-<a href="https://github.com/priyanka91722"><img src="https://img.shields.io/badge/GitHub-3b82f6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://linkedin.com/in/priyankachavan220406"><img src="https://img.shields.io/badge/LinkedIn-14b8a6?style=for-the-badge" alt="LinkedIn"/></a>
-<a href="https://instagram.com/priyankachavan._"><img src="https://img.shields.io/badge/Instagram-f59e0b?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-<a href="https://discord.gg/WVPtM2UNm"><img src="https://img.shields.io/badge/Discord-8b5cf6?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/></a>
+<a href="https://github.com/priyanka91722"><img src="https://skillicons.dev/icons?i=github" width="48" alt="github"/></a>
+<a href="https://linkedin.com/in/priyankachavan220406"><img src="https://skillicons.dev/icons?i=linkedin" width="48" alt="linkedin"/></a>
+<a href="https://instagram.com/priyankachavan._"><img src="https://skillicons.dev/icons?i=instagram" width="48" alt="instagram"/></a>
+<a href="https://discord.gg/WVPtM2UNm"><img src="https://skillicons.dev/icons?i=discord" width="48" alt="discord"/></a>
 
 </div>
